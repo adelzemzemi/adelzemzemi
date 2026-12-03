@@ -1,24 +1,20 @@
-<p align="center">
-  <a href="https://adelzemzemi.com/?utm_source=github&utm_medium=profile&utm_content=banner"><img src="./banner-2026-11b.png" width="100%" alt="Adel Zemzemi, Senior Laravel Consultant for SaaS: I join your team to build, fix and ship in production. Book a 30-minute call at adelzemzemi.com" /></a>
-</p>
-
 # Adel Zemzemi
 
-Senior Laravel Consultant for SaaS: I fix production bugs, ship features and integrate AI. Laravel, PHP, Vue, Nuxt, TypeScript, AWS. Founder of [Vimatech Ltd](https://vimatech.io), where I build and run my own products.
+Senior software and AI engineer, Laravel specialist. I build your application, or grow the one you already run, from scoping the need to going live, AI included. Ten years of applications in production, in PHP, Laravel, Symfony, Vue and Nuxt.
 
-Near Paris, France · Remote, written-first.
+Paris, France · Remote, written-first.
 
-## What I do for your Laravel SaaS
+## Two ways to work
 
-- **New features shipped, AI included, or the audit findings fixed.** Implementation Sprints of 5 or 10 days: scoped in writing, merged, documented.
-- **Security and code, audited.** The [Laravel Code Audit](https://adelzemzemi.com/laravel-code-audit/?utm_source=github&utm_medium=profile&utm_content=audit): every risk ranked by severity with its fix, a 30/60/90-day plan, a 60-minute debrief. 5 business days.
-- **A senior Laravel lead, every month.** Code reviews, architecture decisions and features, on a Fractional Laravel Lead plan.
+- **A new application, from scratch.** We start from your need, agree a first scope in writing, and I ship it all the way to production, the way I took my own SaaS products live.
+- **The application you already run, with your team.** Features, fixes and version upgrades shipped to production, and a team that stays in control of its application. Scoped and priced in writing: an [Implementation Sprint](https://adelzemzemi.com/laravel-implementation-sprint/?utm_source=github&utm_medium=profile&utm_content=sprint) of 5 or 10 days, a [Laravel Code Audit](https://adelzemzemi.com/laravel-code-audit/?utm_source=github&utm_medium=profile&utm_content=audit), or a monthly Fractional Engineering Lead.
+- **AI in either case.** LLM features inside the application, usage capped per customer, a fallback provider, only the data each feature needs. Or an MCP server, so your customers' AI assistants can read their data in your app, with their consent.
 
-**[Book a 30-minute call →](https://adelzemzemi.com/?utm_source=github&utm_medium=profile&utm_content=cta)**
+**[Book a 30-minute call](https://adelzemzemi.com/?utm_source=github&utm_medium=profile&utm_content=cta)**
 
 ## Open source
 
-Laravel packages extracted from my own products, published on Packagist under [vimatech-io](https://github.com/vimatech-io).
+Laravel packages extracted from my own SaaS products, published on Packagist under [vimatech-io](https://github.com/vimatech-io). See how I work first: [adelzemzemi.com/open-source](https://adelzemzemi.com/open-source/?utm_source=github&utm_medium=profile&utm_content=open-source).
 
 - [Laravel Membership](https://github.com/vimatech-io/laravel-membership) · polymorphic memberships: who belongs to what, and with which role
 - [Laravel Invitations](https://github.com/vimatech-io/laravel-invitations) · email invitations to any Eloquent model
@@ -34,14 +30,16 @@ Laravel packages extracted from my own products, published on Packagist under [v
 
 - [Your encrypted localStorage values can be swapped](https://adelzemzemi.github.io/CryptoBox/swapped-ciphertexts/) · the gap I found in my own encryption library, and how AES-GCM closes it without storing an extra byte
 
-## Products
+## SaaS products I founded and built
 
-- [MakeResume](https://makeresume.io) · SaaS resume builder, live. Laravel, Vue, Inertia, Paddle, AWS. Designed, built and run alone.
-- [Rendevo](https://rendevo.com) · Booking SaaS that qualifies leads first: prospects answer your questions, and only those who match your rules can book. Live. Laravel API, Nuxt, Astro, Paddle, Google and Outlook calendars. Designed, built and run alone.
+Both are run by [Vimatech Ltd](https://vimatech.io), my UK company.
+
+- [MakeResume](https://makeresume.io) · resume builder with AI features, live. Laravel, Vue, Inertia, Paddle, AWS. Built from scratch and taken to production.
+- [Rendevo](https://rendevo.com) · booking that qualifies leads first: prospects answer your questions, and only those who match your rules can book. Live. Laravel API, Nuxt, Astro, Paddle subscriptions, Stripe Connect so customers bill their own clients, Google Calendar, and a [read-only Claude connector](https://rendevo.com/features/claude-connector/) (remote MCP server, OAuth consent). Built from scratch and taken to production.
 
 ## Stack
 
-`Laravel` `PHP` `Vue` `Nuxt` `TypeScript` `AWS` `FrankenPHP` `PostgreSQL` `Redis` `Docker` `Cloudflare` `CI/CD` · `Symfony`
+`Laravel` `PHP` `Symfony` `Vue` `Nuxt` `TypeScript` `AWS` `FrankenPHP` `PostgreSQL` `Redis` `Docker` `Cloudflare` `CI/CD`
 
 ## Contact
 
