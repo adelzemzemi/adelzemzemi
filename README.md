@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://adelzemzemi.com/?utm_source=github&utm_medium=profile&utm_content=banner"><img src="./banner-2026-12.png" width="100%" alt="Adel Zemzemi, software and AI engineering. Build your application, or grow the one you have. From scoping to production, AI included. adelzemzemi.com" /></a>
+</p>
+
 # Adel Zemzemi
 
 Senior software and AI engineer, Laravel specialist. I build your application, or grow the one you already run, from scoping the need to going live, AI included. Ten years of applications in production, in PHP, Laravel, Symfony, Vue and Nuxt.
@@ -44,3 +48,4 @@ Both are run by [Vimatech Ltd](https://vimatech.io), my UK company.
 ## Contact
 
 [adelzemzemi.com](https://adelzemzemi.com/?utm_source=github&utm_medium=profile&utm_content=contact) · [LinkedIn](https://www.linkedin.com/in/adel-zemzemi/) · [X](https://x.com/adelzemzemi) · [dev.to](https://dev.to/adelzemzemi) · [hello@adelzemzemi.com](mailto:hello@adelzemzemi.com)
+
